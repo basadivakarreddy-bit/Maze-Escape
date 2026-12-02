@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#07110d" />
+    <meta name="description" content="Maze Escape: The Lost Labyrinth — a first-person forest maze adventure." />
+    <title>MAZE ESCAPE — The Lost Labyrinth</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+      <div id="vignette"></div>
+      <header id="hud" class="hidden">
+        <div class="objective"><span class="eyebrow">CURRENT OBJECTIVE</span><strong>Find the way out</strong></div>
+        <div class="stats"><span id="timer">00:00</span><span id="status">FOREST · LEVEL 01</span></div>
+      </header>
+      <div id="crosshair" class="hidden"><i></i><b></b></div>
+      <div id="toast" class="hidden"></div>
+      <section id="menu" class="screen">
+        <div class="menu-panel">
+          <p class="eyebrow">A FIRST-PERSON ADVENTURE</p>
+          <h1>MAZE<br><em>ESCAPE</em></h1>
+          <p class="subtitle">THE LOST LABYRINTH</p>
+          <p class="intro">The forest has changed. Paths shift beneath the canopy. Find the exit before night swallows the trail.</p>
+          <button id="start" class="primary">ENTER THE FOREST <span>↗</span></button>
+          <div class="menu-foot"><span>WASD / JOYSTICK TO MOVE</span><span>LOOK AROUND TO EXPLORE</span></div>
+        </div>
+        <div class="version">PROTOTYPE 0.1 · PHASE ONE</div>
+      </section>
+      <section id="pause" class="screen hidden">
+        <div class="modal">
+          <p class="eyebrow">TAKE A BREATH</p><h2>PAUSED</h2>
+          <button id="resume" class="primary">RESUME</button>
+          <button id="restart" class="secondary">RESTART MAZE</button>
+        </div>
+      </section>
+      <section id="win" class="screen hidden">
+        <div class="modal">
+          <p class="eyebrow">YOU FOUND YOUR WAY</p><h2>ESCAPED</h2>
+          <p id="final-time">Your time: 00:00</p>
+          <button id="play-again" class="primary">EXPLORE AGAIN</button>
+        </div>
+      </section>
+      <div id="mobile-controls" class="hidden">
+        <div id="joystick"><div id="stick"></div></div>
+        <div class="mobile-hint">DRAG LEFT STICK TO MOVE · DRAG RIGHT SIDE TO LOOK</div>
+      </div>
+      <div id="help" class="hidden">WASD MOVE · MOUSE LOOK · SHIFT SPRINT · ESC PAUSE</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
