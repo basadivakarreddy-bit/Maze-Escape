@@ -1,4 +1,4 @@
- MAZE ESCAPE: THE LOST LABYRINTH
+# MAZE ESCAPE: THE LOST LABYRINTH
 
 A browser-based first-person forest maze prototype built with Vite, TypeScript and Three.js.
 
